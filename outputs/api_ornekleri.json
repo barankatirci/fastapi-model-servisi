@@ -1,0 +1,62 @@
+{
+  "basarili": {
+    "istek": {
+      "MedInc": 8.3252,
+      "HouseAge": 41,
+      "AveRooms": 6.98,
+      "AveBedrms": 1.02,
+      "Population": 322,
+      "AveOccup": 2.55,
+      "Latitude": 37.88,
+      "Longitude": -122.23
+    },
+    "durum_kodu": 200,
+    "yanit": {
+      "tahmin": 4.2009,
+      "tahmin_usd": 420088
+    }
+  },
+  "hatali_tur": {
+    "istek": {
+      "MedInc": "yuksek",
+      "HouseAge": 41,
+      "AveRooms": 6.98,
+      "AveBedrms": 1.02,
+      "Population": 322,
+      "AveOccup": 2.55,
+      "Latitude": 37.88,
+      "Longitude": -122.23
+    },
+    "durum_kodu": 422,
+    "yanit": {
+      "hatalar": [
+        {
+          "alan": "body.MedInc",
+          "mesaj": "Input should be a valid number",
+          "tur": "float_type"
+        }
+      ]
+    }
+  },
+  "eksik_alan": {
+    "istek": {
+      "MedInc": 8.3252,
+      "HouseAge": 41,
+      "AveRooms": 6.98,
+      "AveBedrms": 1.02,
+      "Population": 322,
+      "AveOccup": 2.55,
+      "Longitude": -122.23
+    },
+    "durum_kodu": 422,
+    "yanit": {
+      "hatalar": [
+        {
+          "alan": "body.Latitude",
+          "mesaj": "Field required",
+          "tur": "missing"
+        }
+      ]
+    }
+  }
+}

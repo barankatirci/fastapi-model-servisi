@@ -1,0 +1,14 @@
+{
+  "egitim_ornek_sayisi": 16512,
+  "test_ornek_sayisi": 4128,
+  "egitim": {
+    "MAE": 0.275,
+    "RMSE": 0.4006,
+    "R2": 0.8799
+  },
+  "test": {
+    "MAE": 0.3111,
+    "RMSE": 0.4654,
+    "R2": 0.8347
+  }
+}
