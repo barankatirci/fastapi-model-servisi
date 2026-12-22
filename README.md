@@ -4,6 +4,10 @@
 
 California Housing verisiyle eğitilen bir regresyon modelini FastAPI üzerinden sunan dönem projesi.
 
+## Problem
+
+Bir bölgenin gelir, ev yaşı, oda sayısı, nüfus ve konum bilgilerinden medyan ev değerini tahmin etmek (regresyon) ve eğitilen modeli bir web servisi olarak sunmak.
+
 ## Veri kaynağı
 
 - California Housing, 1990 ABD nüfus sayımı (20.640 satır, 8 özellik)
@@ -48,10 +52,11 @@ Yanıttaki `tahmin` 100.000 dolar birimindedir. Eksik, yanlış türde, aralık 
 
 Test verisinde ortalama mutlak hata yaklaşık 31.100 dolardır (1990 fiyatlarıyla). Eğitim sonuçlarının testten biraz iyi olması hafif bir aşırı öğrenmeye işaret eder.
 
+![Gerçek ve tahmin](outputs/gercek_vs_tahmin.png)
+
 ## Proje çıktıları
 
-- Başarılı istek: `outputs/api_ornekleri.json`
-- Hatalı tür ve eksik alan: `outputs/hata_ornekleri.json`
+- Başarılı, hatalı tür ve eksik alan örnekleri: `outputs/api_ornekleri.json`
 - Model sonuçları: `outputs/metrics.json`, `outputs/gercek_vs_tahmin.png`
 - Swagger görüntüsü: [docs/swagger.png](docs/swagger.png)
 - Akış şeması: [docs/akis_semasi.md](docs/akis_semasi.md)
