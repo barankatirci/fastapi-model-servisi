@@ -1,9 +1,24 @@
-# Geliştirme Süreci
+# Geliştirme Notları
 
-1. Projeye önce eğitim kodunu (`train_model.py`) ve servis kodunu (`main.py`) ayırarak başladım.
-2. Model olarak HistGradientBoostingRegressor seçtim, çünkü eğitimi hızlıdır, ölçekleme gerektirmez ve model dosyasının küçük kalmasını bekliyorum.
-3. Pydantic'te `strict=True` kullandım; böylece "8.3" gibi metinler sessizce sayıya çevrilmiyor.
-4. Testte NaN ve sonsuz değerleri de denedim ve bunların 422 ile reddedildiğini gördüm.
-5. Swagger ekranında 422 örneğinin gerçek yanıtla uyuşmadığını fark edip `HataYaniti` modelini ekledim.
-6. Geliştirme ortamında veri indirme sitesi kapalı olduğu için kodu önce rastgele üretilmiş deneme verisiyle sınadım; bu sonuçlar projeye eklenmedi.
-7. Projeyi geliştirirken yapay zeka asistanı Claude'dan yardım aldım.
+## Ne denedim
+Eğitim kodunu (`train_model.py`) ve servis kodunu (`main.py`) ayırdım.
+
+Model olarak HistGradientBoostingRegressor kullandım, çünkü hızlı ve ölçekleme gerektirmiyor.
+
+Başarılı, yanlış türde ve eksik alanlı istekleri `ornek_istekler.py` ve Swagger ile denedim.
+
+
+## Ne yanlış gitti, nasıl düzelttim
+`pip` komutu tanınmadı. Python'u kurup sanal ortam içinde `python -m pip` kullandım.
+
+Python 3.15 ile `pandas` kurulamadı, kaynaktan derleme hata verdi. Python 3.13 ile yeni bir sanal ortam kurunca kurulum tamamlandı.
+
+İlk çalıştırmada scikit-learn'ün yüklenmesi çok uzun sürdü ve komutu durdurdum. Tekrar çalıştırınca eğitim sonuçlandı.
+
+GitHub'da akış şeması çizim olarak açılmadı. Şemayı PNG resmi olarak ekledim.
+
+Swagger'daki 422 örneği gerçek hata yanıtıyla uyuşmuyordu. `HataYaniti` modeli eklenerek düzeltildi.
+
+
+## Yapay zeka kullanımı
+Projeyi geliştirirken Claude'dan yardım aldım. İlk kod testleri, veriye erişilemeyen bir ortamda rastgele deneme verisiyle yapıldı; o sonuçlar projeye eklenmedi.
